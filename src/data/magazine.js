@@ -12,6 +12,13 @@ export const magazineIssues = [
     title: 'Gurukulam Magazine - Novemver',
     pdf: 'https://drive.google.com/file/d/1u1nz8HzbqsVYeCkhr0HrV7XM3mQwOAWA/view?usp=drive_link',
     drive: ''
+  },
+  {
+    id: 3,
+    chapter: 'Magazine Editions',
+    title: 'Gurukulam Magazine - December 2026 (Edition 3)',
+    pdf: '/gurukulam-magazine-december-2026.pdf',
+    drive: ''
   }
 ];
 
