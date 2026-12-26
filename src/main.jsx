@@ -1776,8 +1776,8 @@ function GurukulamMagazine() {
     '/gurukulam-magazine.pdf';
 
   const embedSrc =
-    selectedIssue?.drive && !selectedIssue?.pdf
-      ? selectedIssue.drive.replace(
+    rawSource.includes('drive.google.com')
+      ? rawSource.replace(
         /\/view(\?.*)?$/,
         '/preview'
       )
